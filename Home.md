@@ -15,7 +15,7 @@ DNetHelPer网络调试工具（简称Nh）是一个使用C++编写、基于[QT](
 * 集成lua库，可在线编写业务脚本，对接收、发送数据做简单处理
 
 ## 文档 
-* 结构设计
+* [结构设计](https://github.com/basenumber/DNetHelper/blob/main/doc/design/overview.md)
 * API说明
 * 用户手册
 * 版本
